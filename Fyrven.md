@@ -1,0 +1,1 @@
+Mostly city continent. Very little green area left.
