@@ -1,6 +1,6 @@
 # Aecora
 ## Continents
-### [[Angeath]]
+### [[Ugorath]]
 ### [[Ericai]]
 ### [[Isilkyr]]
 ### [[Vasaar]]
