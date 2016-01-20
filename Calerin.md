@@ -1,0 +1,1 @@
+Green, sparsely populated continent with a few villages scattered across.
