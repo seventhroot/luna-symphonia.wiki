@@ -1,0 +1,9 @@
+# Aecora
+## Continents
+### [[Angeas]]
+### [[Ericai]]
+### [[Isilkyr]]
+### [[Vasaar]]
+### [[Fyrven]]
+### [[Calerin]]
+### [[Silphia]]
