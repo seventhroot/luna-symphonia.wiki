@@ -1,4 +1,5 @@
 # Aecora
+![Aecora](http://i.imgur.com/dDn6Z5D.png)
 ## Continents
 ### [[Ugorath]]
 ### [[Ericai]]
