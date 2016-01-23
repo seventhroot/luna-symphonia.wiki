@@ -15,6 +15,6 @@ Most individual villages follow an [absolute monarchy](https://en.wikipedia.org/
 ## Cities
 None
 ## Villages
-### [[Acharantus]]
+### [[Reimtus]]
 ### [[Brigaithe]]
 ### [[Duromarus]]
