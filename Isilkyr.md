@@ -1,6 +1,8 @@
 ![Isilkyr](https://photos-6.dropbox.com/t/2/AAA1TKghVGiz7dGzQfL7N2xfsEUq9Qa2B6E-w3gQ3kEodg/12/454714010/png/32x32/3/1453680000/0/2/Aecora.png/ELv5s9YDGBMgBygH/P2wdaM78DHQ9MAlWKN-w1TJpP5YSghtxrtDrerdJnWA?size_mode=3&size=1280x960)
 
-Mostly ice continent.
+# Isilkyr
+## Mostly ice continent.
+### Main Export: Oil (North),Ice (West) Tourism: Ski Resort (West)
 
 The northern region of Isilkyr is owned by the Oil Tycoons of [[Fyrven]] and is mined for its natural oil. A small village and port was built in the North-West to accommodate the workers and to export the oil due to laws prevented the barons from moving oil past the North-South border.
 
