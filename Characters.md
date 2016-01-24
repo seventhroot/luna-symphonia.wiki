@@ -1,5 +1,7 @@
 &raquo; [[Home]] &raquo; Characters
 
 # Characters
-
-* [[Aina]]
+* [[Playable]]
+* [[Supporting]]
+* [[NPCs]]
+* [[Deities]]
