@@ -1,8 +1,8 @@
 &raquo; [[Home]] &raquo; Characters
 
 # Characters
-* [[Playable]]
-* [[Supporting]]
-* [[Enemies]]
+* [[Playable Characters]]
+* [[Supporting Characters]]
+* [[Enemy Characters]]
 * [[Deities]]
-* [[Background]]
+* [[Background Characters]]
