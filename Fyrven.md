@@ -1,3 +1,5 @@
+![Fyrven](https://photos-4.dropbox.com/t/2/AAAqkJZTo6hbqGi3T0uWOMSu3eVfC8Mg-OJqhfYAg9QEfg/12/454714010/png/32x32/3/1453672800/0/2/Fryven%20Borders.png/ELv5s9YDGBIgBygH/WKfDIVH3hg9y1ud58zeCRb_P3PBnXVa0Ave7slzUSJA?size_mode=3&size=1280x960)
+
 Mostly city continent. Very little green area left.
 
 Fryven is connected by a large Underground Train Network
