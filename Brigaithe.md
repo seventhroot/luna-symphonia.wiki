@@ -20,5 +20,5 @@ As stone walls were beginning to appear, the first shelter on Brigaithe was crea
 
 Brigaithe's council room (the large round building in the centre of the village) and village hall (a long building with a large table) now serve as central gathering points for the community. There are several families now living there.
 
-## Government
+## Governance
 All decisions in Brigaithe must go through a council meeting of the elders. No one elder has the power to make a decision.
