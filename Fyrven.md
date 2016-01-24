@@ -1,8 +1,7 @@
 ![Fyrven](https://photos-4.dropbox.com/t/2/AAAqkJZTo6hbqGi3T0uWOMSu3eVfC8Mg-OJqhfYAg9QEfg/12/454714010/png/32x32/3/1453672800/0/2/Fryven%20Borders.png/ELv5s9YDGBIgBygH/WKfDIVH3hg9y1ud58zeCRb_P3PBnXVa0Ave7slzUSJA?size_mode=3&size=1280x960)
-
-Mostly city continent. Very little green area left.
-
-Fryven is connected by a large Underground Train Network
+# Fryven
+## Mostly city continent. Very little green area left. It is connected by a large Underground Train Network
+### Main Exports are Oil, with a minute market of fish.
 
 Supposed as a City of Light, A golden Metroplis, North Fyrven was suppose to be a glimmering city of forward thinking. However North Fryven has fallen down the way side becoming the biggest poluter in Aecora. With rows upon rows of cheap block flats for as far as the eye can see. The Underground Network that reaches out here once just rushed commuters to their places of work in the centre but is now a front for organized crimes, the trains are hhardly cleaned and the tracks rarely mantained. If you want stolen goods the Underground is the place to go. Above ground the pollution creates a thick dense fog that smothers the city in darkness, the alley ways often house mugging, shootings and all manner of crimes. If you visit Fyrven you best stick to the main streets and stay indoors as much as possible. Even though there are lots of flats, homelessness is still rampant in the streets.
 
