@@ -6,3 +6,4 @@ The continent is a green, sparsely populated place with a few villages scattered
 * [[Tirnatos]]
 * [[Talamgaith]]
 * [[Foramaris]]
+* [[Riochfara]]
