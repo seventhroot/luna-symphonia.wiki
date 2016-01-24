@@ -17,5 +17,6 @@ Reimtus is established next to a small stream. One family lives there.
 ### Third Age
 Reimtus is now a small village with several more families having settled there following the first.
 
-## Government
+## Governance
+
 The eldest woman descending from the village's first family is in charge of the settlement. This passes on to her eldest daughter upon her death.
