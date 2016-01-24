@@ -1,3 +1,5 @@
+![](https://www.dropbox.com/s/0xldndx6clqsm1y/Fryven%20Borders.png?dl=0)
+
 Mostly city continent. Very little green area left.
 
 Fryven is connected by a large Underground Train Network
@@ -20,4 +22,4 @@ Just north of the Fishing Village is the last part of greenery in Fryven, It has
 
 The Southern area is mainly suburbs with a few mines dotted here and there. It's once unique little towns are now crushed by the pollution its neighbours produce.
 
-The most Northen part of Fryven is a suburb of the "Golden Metropolis" And is the only port that has freight and passenger links to the north west tip of Isilyker. There is a direct oil track link to the Southern commercial port due to it being the only port that can import the oil from the north of Isilyker which is owned by the Fryven Oil Tycoons.
+The most Northen part of Fryven is a suburb of the "Golden Metropolis" And is the only port that has freight and passenger links to the north west tip of Isilyker. There is a direct oil track link to the Southern commercial port due to it being the only port that can import the oil from the north of Isilyker (which is owned by the Fryven Oil Tycoons) due to law disputes between the neighbouring countries of Isilyker.
