@@ -17,4 +17,3 @@ None
 ## Villages
 ### [[Reimtus]]
 ### [[Brigaithe]]
-### [[Duromarus]]
