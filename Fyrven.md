@@ -15,7 +15,7 @@ The Western side of Fyrven, originally a beautiful natural forest, now has been 
 
 The Southern most tip of Fyrven is a small fishing town with little ports. Only one line heads out from here. The main produce of this town is fish but there is an occasional passenger boat to [[Calerin]] and [[Silphia]] if you do not want to use the commercial vessels in the south-east.
 
-The South-East of Fyrven is a Giant Commercial port, importing the best items from [[Vassar]], [[Ericai]] and [[Silphia]]. It is the main export of oil for Fyrven with direct oil tracks to the refinery in the wastelands and the port in the north. Often Cruises and Luxury Liners will depart or settle here. Has passenger routes to [[Vassar]], [[Ericai]] and [[Silphia]].
+The South-East of Fyrven is a Giant Commercial port, importing the best items from [[Vasaar]], [[Ericai]] and [[Silphia]]. It is the main export of oil for Fyrven with direct oil tracks to the refinery in the wastelands and the port in the north. Often Cruises and Luxury Liners will depart or settle here. Has passenger routes to [[Vasaar]], [[Ericai]] and [[Silphia]].
 
 Just north of the Fishing Village is the last part of greenery in Fyrven, It has protection laws due to it being the only habitat of the [[Fyrven Bird]].
 
