@@ -15,5 +15,5 @@ Most individual villages follow an [absolute monarchy](https://en.wikipedia.org/
 ## Cities
 None
 ## Villages
-### [[Reimtus]]
-### [[Brigaithe]]
+* [[Reimtus]]
+* [[Brigaithe]]
