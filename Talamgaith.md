@@ -14,6 +14,8 @@ The name "Talamgaith" is derived from the Irish "Talamh" ("land") and "Gaoithe" 
 
 ### Third Age
 
+## Governance
+
 ## Cities
 
 * [[Duromarus]]
