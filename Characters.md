@@ -3,5 +3,6 @@
 # Characters
 * [[Playable]]
 * [[Supporting]]
-* [[NPCs]]
+* [[Enemies]]
 * [[Deities]]
+* [[Background]]
