@@ -1,4 +1,4 @@
-&raquo; [[Home]] &raquo; [[Characters]] &raquo; [[Aina]]
+&raquo; [[Home]] &raquo; [[Characters]] &raquo; Aina
 
 # Aina
 
