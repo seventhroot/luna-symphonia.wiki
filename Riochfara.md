@@ -19,7 +19,7 @@ Stone buildings began to become more prevalent. Villages inland become more comm
 
 Riochfara now has the largest city in [[Calerin]]. Trade routes to other continents begin to be established.
 
-## Government
+## Governance
 
 Riochfara has an absolute monarchy, and the eldest child of the king or queen rules after their death. If they have 
 no child, it passes to their eldest living relative.
