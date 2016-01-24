@@ -2,4 +2,4 @@
 
 # Characters
 
-## [[Aina]]
+* [[Aina]]
