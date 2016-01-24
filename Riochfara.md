@@ -1,4 +1,4 @@
-&raquo; [[Home]] &raquo; [[Aeocra]] &raquo; [[Calerin]] &raquo; Riochfara
+&raquo; [[Home]] &raquo; [[Aecora]] &raquo; [[Calerin]] &raquo; Riochfara
 
 ## Toponymy
 
