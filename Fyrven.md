@@ -1,7 +1,7 @@
-![Fyrven](https://photos-4.dropbox.com/t/2/AAAqkJZTo6hbqGi3T0uWOMSu3eVfC8Mg-OJqhfYAg9QEfg/12/454714010/png/32x32/3/1453672800/0/2/Fryven%20Borders.png/ELv5s9YDGBIgBygH/WKfDIVH3hg9y1ud58zeCRb_P3PBnXVa0Ave7slzUSJA?size_mode=3&size=1280x960)
+![Fyrven](http://i.imgur.com/RbVRYHu.png)
 # Fyrven
-## Mostly city continent. Very little green area left. It is connected by a large Underground Train Network
-### Main Exports are Oil, with a minute market of fish.
+Fyrven is a continent covered predominantly in city, with very little green area left. It is connected by a large Underground Train Network.
+It's main exports are oil, with a minute market of fish.
 
 Supposed as a City of Light, a Golden Metropolis, North Fyrven was supposed to be a glimmering city of forward-thinking. However, North Fyrven has fallen down the wayside, becoming the biggest polluter in Aecora. With rows upon rows of cheap block flats for as far as the eye can see. The Underground Network that reaches out here once just rushed commuters to their places of work in the centre, but it is now a front for organised crimes, the trains hardly cleaned and their tracks rarely maintained. If you want stolen goods, the Underground is the place to go. Above ground the pollution creates a thick, dense fog that smothers the city in darkness; the alley ways often house muggings, shootings and all manner of crimes. When visiting Fyrven, it is best to stick to the main streets and stay indoors as much as possible. Even though there are lots of flats, homelessness is still rampant in the streets.
 
@@ -15,9 +15,9 @@ The Western side of Fyrven, originally a beautiful natural forest, now has been 
 
 The Southern most tip of Fyrven is a small fishing town with little ports. Only one line heads out from here. The main produce of this town is fish but there is an occasional passenger boat to [[Calerin]] and [[Silphia]] if you do not want to use the commercial vessels in the south-east.
 
-The South-East of Fyrven is a Giant Commercial port, importing the best items from [[Vasaar]], [[Ericai]] and [[Silphia]]. It is the main export of oil for Fyrven with direct oil tracks to the refinery in the wastelands and the port in the north. Often Cruises and Luxury Liners will depart or settle here. Has passenger routes to [[Vasaar]], [[Ericai]] and [[Silphia]].
+The South-East of Fyrven is [[Anchor's Rest]], a giant commercial port, known for importing the best items from [[Vasaar]], [[Ericai]] and [[Silphia]]. It is the main export of oil for Fyrven with direct oil tracks to the refinery in the wastelands and the port in the north. Often cruises and luxury liners will depart or settle here. Has passenger routes to [[Vasaar]], [[Ericai]] and [[Silphia]]. There is also an airport where the limited number of [[airships]] depart for the other areas of Fyrven. 
 
-Just north of the Fishing Village is the last part of greenery in Fyrven, It has protection laws due to it being the only habitat of the [[Fyrven Bird]].
+Just north of [[Islesead]] is the last part of greenery, the [[Forest of Alhred]] in Fyrven, it has protection laws due to it being the only habitat of the [[Fyrven Bird]].
 
 The Southern area is mainly suburbs with a few mines dotted here and there. It's once unique little towns are now crushed by the pollution its neighbours produce.
 
