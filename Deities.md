@@ -2,4 +2,9 @@
 
 # Deities
 
+## Calerin
+
 * [[Aer]]
+* [[Fora]]
+* [[Cairn]]
+* [[Abhainn]]
