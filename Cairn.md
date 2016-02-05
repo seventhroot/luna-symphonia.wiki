@@ -1,1 +1,1 @@
-Mountain god. From English word "Cairn"/Irish word "Carn".
+Mountain goddess. From English word "Cairn"/Irish word "Carn".
