@@ -1,0 +1,1 @@
+Mountain god. From English word "Cairn"/Irish word "Carn".
